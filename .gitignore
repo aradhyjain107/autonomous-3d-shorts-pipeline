@@ -1,0 +1,42 @@
+# Secrets, OAuth tokens & environment files (NEVER commit)
+credentials/
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# OS metadata
+.DS_Store
+._*
+
+# Runtime state, queues, locks & logs
+state/
+
+# Local voice weights & heavy binary assets (not tracked in Git)
+assets/voice/*.safetensors
+assets/voice/*.wav
+assets_library/models/
+assets_library/hdris/
+assets_library/pbr/
+assets_library/audio/
+
+# Rendered frames, blends & video outputs
+episodes/
+*.blend
+*.blend1
+*.mp4
+*.mov
+*.wav
+*.part
+*.tmp
+research/tmp/

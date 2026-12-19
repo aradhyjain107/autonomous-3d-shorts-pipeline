@@ -1,0 +1,19 @@
+# Core pipeline dependencies
+numpy>=1.26.0
+pillow>=10.0.0
+scipy>=1.11.0
+soundfile>=0.12.1
+requests>=2.31.0
+
+# Speech-to-text alignment & QA audit
+openai-whisper>=20231117
+
+# Apple Silicon local Kokoro-82M TTS (macOS arm64 only)
+# Install on Apple Silicon Macs:
+#   pip install mlx mlx-audio
+# (Linux/Windows users will need to adapt pipeline/voice_engine.py to an alternative TTS backend)
+
+# Optional: Direct Google OAuth (YouTube Data API v3 & Google Colab GPU offload)
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0

@@ -1,0 +1,281 @@
+{
+  "episode_id": "ep007_soda_can_curved_bottom",
+  "title": "Why Soda Cans Have A Curved Bottom \ud83e\udd14",
+  "topic": "Why aluminum soda cans have a concave inward-curved bottom dome instead of a flat base",
+  "fact_sources": [
+    "episodes/ep007_soda_can_curved_bottom/fact_check.md"
+  ],
+  "required_terms": [
+    "soda",
+    "can",
+    "90",
+    "PSI",
+    "car",
+    "tire",
+    "flat",
+    "bulge",
+    "curved",
+    "dome",
+    "arch",
+    "rim",
+    "30%",
+    "metal",
+    "0.1",
+    "millimeters",
+    "fingertip",
+    "comments"
+  ],
+  "highlight_terms": [
+    "90",
+    "PSI",
+    "flat",
+    "bulge",
+    "0.1",
+    "curved",
+    "dome",
+    "arch",
+    "30%",
+    "fingertip",
+    "comments"
+  ],
+  "youtube_description": "A sealed soda can has to survive up to 90 PSI of carbonation pressure\u2014nearly three times a car tire\u2014inside aluminum walls just 0.1 millimeters thick! A flat bottom would bulge outward and tip over, so engineers press an inward curved dome that works like an arch, pushing force into the thick rolled rim while using 30% less metal.\n\nHow can one fingertip pop 90 PSI open effortlessly? Drop your guess in the comments!\n\n#Shorts",
+  "instagram_caption": "Why is every soda can's bottom curved inward? \ud83e\udd14\n\nInside a warm carbonated can, pressure climbs toward 90 PSI\u2014almost triple a car tire\u2014against aluminum walls just 0.1 mm thick!\n\nA flat bottom would bulge outward and wobble over. That inward dome acts like a tiny arch, channeling force into the thick rolled rim while saving 30% metal.\n\nHow can one fingertip pop 90 PSI open so easily? Guess in the comments \ud83d\udc47\n\n#engineering #physics #sodacan #science #industrialdesign #howitworks #mechanics #3danimation",
+  "tags": [
+    "sodacan",
+    "engineering",
+    "physics",
+    "science",
+    "industrialdesign",
+    "howitworks",
+    "mechanics",
+    "pressure"
+  ],
+  "beats": [
+    {
+      "id": "beat_1a_pressurized_can_hook",
+      "act": "act_1a_hook",
+      "emotion": "hook_shock",
+      "text": "Grip a sealed soda can, and your hand holds — 90 PSI,",
+      "pause_after_s": 0.20,
+      "visual_spec": {
+        "hero_subjects": [
+          "Brushed Anodized Aluminum Soda Can",
+          "Dual-Zone 90 PSI Pressure Gauge",
+          "Everyday Sunlit Oak Tabletop",
+          "Articulated Human Hand",
+          "Braided Steel Pressure Hose"
+        ],
+        "hero_action": "An articulated human hand firmly grips a gleaming crimson FIZZ COLA aluminum soda can resting on a sunlit oak tabletop beside a braided steel pressure hose and live 90 PSI pressure gauge needle climbing swiftly.",
+        "camera_framing": "Low 3/4 hero macro push framing the brushed aluminum can, human hand, and live 90 PSI pressure dial cleanly above the caption band.",
+        "multi_part_proof": "Turned aluminum can with rolled neck chime, stay-on pull-tab rivet lid, articulated human hand, braided steel pressure hose, and dual-zone pressure gauge."
+      },
+      "sfx": [
+        {
+          "type": "caliper_click",
+          "offset_s": 0.03,
+          "gain": 0.28
+        }
+      ]
+    },
+    {
+      "id": "beat_1b_car_tire_scale",
+      "act": "act_1a_hook",
+      "emotion": "hook_shock",
+      "text": "nearly three times a car tire!",
+      "pause_after_s": 0.38,
+      "visual_spec": {
+        "hero_subjects": [
+          "Compact 90 PSI Fizz Cola Can (True Scale vs Car Tire)",
+          "Treaded Rubber Car Tire Comparison",
+          "90 PSI vs 32 PSI Pressure Dials"
+        ],
+        "hero_action": "Hard cut comparing the compact soda can pressurized to 90 PSI against a heavy treaded rubber car tire reading 32 PSI on a sunlit oak tabletop.",
+        "camera_framing": "Elevated three-quarter studio comparison angle showing both pressure gauges and the can-to-tire contrast cleanly.",
+        "multi_part_proof": "Multi-part alloy wheel + treaded rubber car tire beside aluminum soda can and twin calibrated pressure dials."
+      },
+      "sfx": [
+        {
+          "type": "whoosh_up",
+          "offset_s": 0.05,
+          "gain": 0.34
+        }
+      ]
+    },
+    {
+      "id": "beat_2_flat_bottom_bulge",
+      "act": "act_1b_failure",
+      "emotion": "tense_failure",
+      "text": "You see, on a flat bottom, that pressure would bulge it outward — and tip it over.",
+      "pause_after_s": 0.44,
+      "visual_spec": {
+        "hero_subjects": [
+          "Flat-Bottom Aluminum Can Cutaway",
+          "Crimson Downward Pressure Arrows",
+          "Bulged Convex Base Wobbling"
+        ],
+        "hero_action": "Inside a cutaway flat-bottom aluminum can, glowing crimson pressure arrows push straight down on the flat base plate, popping it outward into a convex bulge so the can rocks and tips off-balance.",
+        "camera_framing": "Low macro cutaway tracking the flat base plate snapping into a convex bulge and wobbling on the steel bench.",
+        "multi_part_proof": "Cutaway brushed aluminum cylinder, carbonated amber fluid & rising bubbles, convex deforming base, and downward pressure vectors."
+      },
+      "sfx": [
+        {
+          "type": "aluminum_bulge_ping",
+          "at_word": "bulge",
+          "lead_s": -0.04,
+          "gain": 0.52
+        }
+      ]
+    },
+    {
+      "id": "beat_3_paper_thin_wall",
+      "act": "act_2a_wall",
+      "emotion": "curious_pivot",
+      "text": "Even crazier, the aluminum wall is just — 0.1 millimeters thick.",
+      "pause_after_s": 0.36,
+      "visual_spec": {
+        "hero_subjects": [
+          "Cross-Section Aluminum Can Wall",
+          "Open C-Frame Brass Micrometer",
+          "Rolled Chime Base Ring"
+        ],
+        "hero_action": "Extreme macro studio inspection showing a machined brass micrometer pinching the razor-thin 0.1 mm cutaway aluminum sidewall beside the thicker rolled bottom rim.",
+        "camera_framing": "Crisp front-right macro framing the full open C-frame brass micrometer spindle contacting the thin aluminum wall.",
+        "multi_part_proof": "Cutaway aluminum can shell with realistic wall gauge, open C-frame brass micrometer with knurled thimble and steel probe."
+      },
+      "sfx": [
+        {
+          "type": "caliper_click",
+          "at_word": "0.1",
+          "lead_s": -0.04,
+          "gain": 0.38
+        }
+      ]
+    },
+    {
+      "id": "beat_4_inward_curved_dome",
+      "act": "act_2b_arch",
+      "emotion": "aha_reveal",
+      "text": "So engineers stamp an inward curved dome into the base.",
+      "pause_after_s": 0.34,
+      "visual_spec": {
+        "hero_subjects": [
+          "Inverted Aluminum Can Concave Dome",
+          "Machined Steel Stamping Die",
+          "Polished Hemispherical Bottom Cavity"
+        ],
+        "hero_action": "An aluminum can flips smoothly to showcase its gleaming concave hemispherical bottom dome as a precision steel forming punch presses and reveals the curved inner arch profile.",
+        "camera_framing": "Dynamic low-angle upward 3/4 macro spotlighting the mirror-bright concave aluminum dome and thick rolled stand ring.",
+        "multi_part_proof": "Sculpted inward hemispherical dome, beveled rolled stand chime, concentric forming rings, and machined steel die base."
+      },
+      "sfx": [
+        {
+          "type": "whoosh_down",
+          "at_word": "dome",
+          "lead_s": -0.04,
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "beat_5_arch_redirects_rim",
+      "act": "act_2b_arch",
+      "emotion": "aha_reveal",
+      "text": "Just like an arch, it channels force straight into the thick outer rim,",
+      "pause_after_s": 0.21,
+      "visual_spec": {
+        "hero_subjects": [
+          "Cutaway Domed Can Cross-Section",
+          "Cyan Curved Arch Force Streamlines",
+          "Reinforced Rolled Base Chime Ring"
+        ],
+        "hero_action": "Side cutaway of the curved-dome can shows smooth cyan force streamlines curving gracefully along the concave arch and locking cleanly into the reinforced rolled aluminum rim.",
+        "camera_framing": "Tight eye-level cross-section macro with glowing cyan arch streamlines clearly tracing compression into the thick outer rim.",
+        "multi_part_proof": "Clean cutaway domed aluminum base, amber carbonated liquid with rising bubbles, curved cyan force curves (Emission <= 0.78), and thick rolled chime."
+      },
+      "sfx": [
+        {
+          "type": "caliper_click",
+          "at_word": "rim",
+          "lead_s": -0.04,
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "beat_6_thirty_percent_less_metal",
+      "act": "act_3a_payoff",
+      "emotion": "payoff_awe",
+      "text": "holding all that pressure — with 30% less metal.",
+      "pause_after_s": 0.36,
+      "visual_spec": {
+        "hero_subjects": [
+          "Thick Flat-Base Can vs Slim Domed Can",
+          "Dual-Zone 90 PSI Pressure Gauge",
+          "10 vs 7 Beveled Aluminum Billet Disc Stacks"
+        ],
+        "hero_action": "Split studio rig contrasts a heavy thick solid-flat-bottomed can against the sleek lightweight domed can holding steady beside 10 vs 7 beveled aluminum billet disc stacks in the crimson 90 PSI high-pressure zone.",
+        "camera_framing": "Clean elevated 3/4 split comparison placing both cans, the Disc Stacks, and the 90 PSI pressure dial strictly above the 72.5% Y caption band.",
+        "multi_part_proof": "Split brushed-steel lab pedestal comparing thick solid flat-bottom plate vs slim curved dome profile, 10 vs 7 beveled aluminum billet disc stacks, and crimson 90 PSI dial."
+      },
+      "sfx": [
+        {
+          "type": "whoosh_up",
+          "at_word": "30%",
+          "lead_s": -0.04,
+          "gain": 0.36
+        }
+      ]
+    },
+    {
+      "id": "beat_7_nested_stack_payoff",
+      "act": "act_3a_payoff",
+      "emotion": "payoff_awe",
+      "text": "Plus, that recessed rim locks neatly onto cans stacked below.",
+      "pause_after_s": 0.46,
+      "visual_spec": {
+        "hero_subjects": [
+          "Stacked Aluminum Soda Can Column",
+          "Nested Chime-Over-Lid Cutaway Seam",
+          "Brushed Steel Studio Plinth"
+        ],
+        "hero_action": "An upper brushed aluminum can descends smoothly and seats its recessed bottom chime squarely onto the tapered top lid of the can below, locking into a rock-steady stack.",
+        "camera_framing": "Crisp side-macro tracking the upper can nesting onto the lower can lid, then widening slightly to show the aligned stack.",
+        "multi_part_proof": "Precision tapered can necks, double-seamed top lids, stay-on tabs, and interlocking recessed base chime."
+      },
+      "sfx": [
+        {
+          "type": "caliper_click",
+          "at_word": "locks",
+          "lead_s": -0.04,
+          "gain": 0.44
+        }
+      ]
+    },
+    {
+      "id": "beat_8_curiosity_pull_tab_hook",
+      "act": "act_3b_curiosity",
+      "emotion": "curiosity_stinger",
+      "text": "Guess in the comments how one fingertip pops it!",
+      "visual_spec": {
+        "hero_subjects": [
+          "Macro Stay-On Aluminum Pull-Tab Lid",
+          "Central Rivet Pivot & Pre-Scored Tear Groove",
+          "Articulated 5-Finger Human Hand & Index Fingertip",
+          "Pop-Open Oval Drink Panel",
+          "Raking Studio Key Light"
+        ],
+        "hero_action": "An articulated 5-finger human hand and index fingertip hooks beneath the rear pull-tab ring and lifts upward, pivoting the tab around the central rivet as a Class-2 lever to punch the pre-scored oval drink panel inward into the dark can cavity.",
+        "camera_framing": "Two-angle hero macro (3/4 oblique then tight top-down close-up) keeping the articulated hand, aluminum lid, pull-tab lever, and popped dark mouth centered cleanly above the caption band.",
+        "multi_part_proof": "Double-seamed can lid rim, articulated human hand, ring pull-tab with rolled finger edge, central domed rivet, and recessed oval score panel."
+      },
+      "sfx": [
+        {
+          "type": "can_pop_fizz",
+          "at_word": "pops",
+          "lead_s": -0.03,
+          "gain": 0.46
+        }
+      ]
+    }
+  ]
+}
